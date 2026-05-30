@@ -3,5 +3,5 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
-  <Project Path="lynns-library.vcxproj" />
+  <Project Path="lynns-library.vcxproj" Id="da6f7257-33d3-476d-813b-0c089101cbaf" />
 </Solution>
